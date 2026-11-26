@@ -1,150 +1,186 @@
+# 👋 Hey, I'm Soumik Chakraborty
+
 <div align="center">
 
-<!-- Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0891b2,100:06b6d4&height=220&section=header&text=SOUMIK%20CHAKRABORTY&fontSize=40&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descSize=18&descAlignY=60"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Soumik%20Chakraborty&fontSize=42&fontAlignY=35&animation=fadeIn"/>
+<a href="https://github.com/soumik88s">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Building+Ideas+Into+Reality+%F0%9F%9A%80;Full+Stack+Development+%F0%9F%92%BB;Exploring+Artificial+Intelligence+%F0%9F%A4%96;Learning+%E2%80%A2+Building+%E2%80%A2+Improving+%F0%9F%94%A5;Code+is+My+Creative+Canvas+%E2%9C%A8" alt="Typing SVG"/>
+</a>
 
-<!-- Typing Animation -->
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%F0%9F%92%BB;Artificial+Intelligence+Enthusiast+%F0%9F%A4%96;Software+Developer+in+Progress+%F0%9F%9A%80;Problem+Solver+%F0%9F%A7%A9;Building+Ideas+Into+Reality+%E2%9C%A8"/>
+[![GitHub](https://img.shields.io/badge/GitHub-soumik88s-181717?style=for-the-badge&logo=github)](https://github.com/soumik88s)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/soumik-chakraborty-793647294/)
+[![Email](https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soumikchakraborty88s@gmail.com)
 
-<br>
-
-
+<img src="https://komarev.com/ghpvc/?username=soumik88s&label=PROFILE+VIEWS&color=0891b2&style=flat-square" alt="Profile Views"/>
 
 </div>
 
 ---
 
-# 💫 About Me:
+## 🧑‍💻 About Me
 
-🎓 B.Tech student in Computer Science and Business Systems at Techno Main Salt Lake<br>
-💻 Passionate about Full-Stack Development, Artificial Intelligence, and Problem Solving<br>
-🚀 Experienced with Python, Java, JavaScript, React, Node.js, PHP, Firebase, MongoDB, MySQL, and PostgreSQL<br>
-🤖 Interested in building AI-powered applications, intelligent recommendation systems, and modern web experiences<br>
-🛠️ Built projects including AI Internship Recommender, Scholarship Management System, and AI Career Intelligence System<br>
-🌱 Continuously learning, building, and exploring new technologies<br>
-🎯 Focused on becoming a skilled Software Developer & AI Engineer
+```yaml
+name: Soumik Chakraborty
+education: B.Tech - Computer Science & Business Systems
+college: Techno Main Salt Lake
+interests:
+  - Full Stack Development
+  - Artificial Intelligence
+  - Machine Learning & NLP
+  - Problem Solving
+  - Building Real-World Applications
+currently_exploring:
+  - RAG
+  - Semantic Search
+  - Sentence-BERT
+  - FastAPI
+goal: Building meaningful technology through continuous learning
+```
+
+- 🎓 Undergraduate in **Computer Science & Business Systems**
+- 💻 Building modern full-stack web applications and interactive experiences
+- 🤖 Exploring AI, NLP, Machine Learning and intelligent applications
+- 🚀 Turning ideas into functional, real-world projects
+- 🧠 Strengthening programming fundamentals and problem-solving skills
+- 🌱 Learning, experimenting, building and improving every day
 
 ---
 
-# 🌐 Socials:
+## 🚀 Featured Projects
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/soumik-chakraborty-793647294/">
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+### 🤖 NEXA AI
+**One Intelligence. Every Possibility.**
+
+An AI-powered application designed to bring intelligent assistance, research capabilities and data-driven interactions into one experience.
+
+<a href="https://nexa-ai-f1y0.onrender.com/">
+<img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_NEXA_AI-06b6d4?style=for-the-badge"/>
+</a>
+<a href="https://github.com/soumik88s/NEXA-AI">
+<img src="https://img.shields.io/badge/💻_Source_Code-GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://mastodon.social/@Soumik%20Chakraborty">
-<img src="https://img.shields.io/badge/Mastodon-%232B90D9.svg?style=for-the-badge&logo=mastodon&logoColor=white"/>
+---
+
+### 📄 CVFORGE
+
+An application focused on helping users create and manage professional CVs with a modern, intuitive interface.
+
+<a href="https://cvforge-2.onrender.com/">
+<img src="https://img.shields.io/badge/🌐_Live_Demo-Explore_CVFORGE-8b5cf6?style=for-the-badge"/>
+</a>
+<a href="https://github.com/soumik88s/CVFORGE">
+<img src="https://img.shields.io/badge/💻_Source_Code-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+---
+
+### 📊 DataForge 95
+
+A data analytics platform focused on transforming data into meaningful insights through an interactive web experience.
+
+<a href="https://dataforge-95.onrender.com/">
+<img src="https://img.shields.io/badge/🌐_Live_Demo-Explore_DataForge-10b981?style=for-the-badge"/>
+</a>
+
+</div>
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&perline=6" />
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&perline=6" />
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&perline=6" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&perline=6" />
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm&perline=6" />
+
+</div>
+
+---
+
+## 🧠 Currently Exploring
+
+<div align="center">
+
+| Technology | Focus |
+|---|---|
+| ⚡ FastAPI | Building Python-based backend APIs |
+| 🧠 NLP | Natural Language Processing |
+| 🔎 Semantic Search | Meaning-based information retrieval |
+| 🧬 Sentence-BERT | Semantic embeddings |
+| 🤖 RAG | Retrieval-Augmented Generation |
+| 🌐 REST APIs | Backend integration and architecture |
+
+</div>
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=soumik88s&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soumik88s&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=soumik88s&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🌐 Let's Connect & Collaborate
+
+<div align="center">
+
+I'm always interested in learning, collaborating, building projects and connecting with fellow developers.
+
+<a href="https://github.com/soumik88s">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://www.linkedin.com/in/soumik-chakraborty-793647294/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="mailto:soumikchakraborty88s@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-# 💻 Tech Stack:
-
-### 👨‍💻 Languages
-
 <div align="center">
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge\&logo=powershell\&logoColor=white)
+### 💡 Think. Build. Break. Learn. Repeat.
 
-</div>
+**Building the future, one commit at a time.**
 
-### 🌐 Frontend & Backend
-
-<div align="center">
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge\&logo=angularjs\&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge\&logo=node.js\&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge\&logo=nestjs\&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge\&logo=socket.io)
-
-</div>
-
-### 🗄️ Databases & Cloud
-
-<div align="center">
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge\&logo=postgresql\&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge\&logo=firebase)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge\&logo=netlify)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge\&logo=vercel)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge\&logo=render)
-
-</div>
-
-### 🛠️ Tools & Others
-
-<div align="center">
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge\&logo=npm\&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge\&logo=storybook\&logoColor=white)
-
-</div>
-
----
-
-# 🚀 What I'm Currently Working On
-
-<div align="center">
-
-```text
-🤖 Artificial Intelligence
-        ↓
-🧠 Machine Learning & NLP
-        ↓
-🌐 Full-Stack Development
-        ↓
-🚀 Building Real-World Applications
-```
-
-</div>
-
----
-
-
-
-
-
----
-
-
-# ✨ Profile Visitors
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=soumik88s&label=Visitors&color=36BCF7&style=for-the-badge"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 💻 Code • 🤖 AI • 🚀 Build • 🌱 Learn
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:0891b2,100:0f172a&height=120&section=footer"/>
 
 </div>
