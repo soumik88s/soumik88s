@@ -23,7 +23,7 @@
 
 <!-- =============== ABOUT ME =============== -->
 
-## 🧑‍💻 About Me
+## A Developer With 99+ Tabs Open
 
 <table>
 <tr>
@@ -58,7 +58,7 @@ I'm a Computer Science & Business Systems undergraduate who enjoys turning creat
 
 <div align="center">
 
-### 🎯 My Developer Philosophy
+### My Developer Mindset
 
 **Think. Build. Break. Learn. Repeat.**
 
