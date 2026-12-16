@@ -1,4 +1,4 @@
-# Hey, I'm Soumik Chakraborty
+# Hey,
 
 <div align="center">
 
