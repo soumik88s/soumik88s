@@ -109,7 +109,7 @@ A data analytics platform focused on transforming data into meaningful insights 
 
 ---
 
-## 🛠️ Tech Arsenal
+## My Coding Weapons
 
 <div align="center">
 
