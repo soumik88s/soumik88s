@@ -179,7 +179,7 @@ I'm always interested in learning, collaborating, building projects and connecti
 
 <div align="center">
 
-### 💡 Think. Build. Break. Learn. Repeat.
+### Think. Build. Break. Learn. Repeat.
 
 **Building the future, one commit at a time.**
 
