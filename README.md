@@ -137,7 +137,7 @@ A data analytics platform focused on transforming data into meaningful insights 
 
 ---
 
-## 🧠 Currently Exploring
+## What's Cooking in My Tech Lab?
 
 <div align="center">
 
@@ -155,7 +155,7 @@ A data analytics platform focused on transforming data into meaningful insights 
 ---
 
 
-## 🌐 Let's Connect & Collaborate
+## Find Me Across the Web
 
 <div align="center">
 
