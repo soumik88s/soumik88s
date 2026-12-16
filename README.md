@@ -66,7 +66,7 @@ I'm a Computer Science & Business Systems undergraduate who enjoys turning creat
 
 ---
 
-## 🚀 Featured Projects
+## Things I've Built
 
 <div align="center">
 
