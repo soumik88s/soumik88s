@@ -20,32 +20,49 @@
 
 ---
 
+
+<!-- =============== ABOUT ME =============== -->
+
 ## 🧑‍💻 About Me
 
-```yaml
-name: Soumik Chakraborty
-education: B.Tech - Computer Science & Business Systems
-college: Techno Main Salt Lake
-interests:
-  - Full Stack Development
-  - Artificial Intelligence
-  - Machine Learning & NLP
-  - Problem Solving
-  - Building Real-World Applications
-currently_exploring:
-  - RAG
-  - Semantic Search
-  - Sentence-BERT
-  - FastAPI
-goal: Building meaningful technology through continuous learning
-```
+<table>
+<tr>
+<td width="60%" valign="middle">
 
-- 🎓 Undergraduate in **Computer Science & Business Systems**
-- 💻 Building modern full-stack web applications and interactive experiences
-- 🤖 Exploring AI, NLP, Machine Learning and intelligent applications
-- 🚀 Turning ideas into functional, real-world projects
-- 🧠 Strengthening programming fundamentals and problem-solving skills
-- 🌱 Learning, experimenting, building and improving every day
+### Hey, I'm Soumik Chakraborty! 👋
+
+**Full Stack Developer | AI Enthusiast**
+
+I'm a Computer Science & Business Systems undergraduate who enjoys turning creative ideas into practical digital experiences.
+
+- 🎓 B.Tech — Computer Science & Business Systems
+- 🏫 Techno Main Salt Lake
+- 💻 Building modern full-stack applications
+- 🤖 Exploring Artificial Intelligence, ML and NLP
+- 🧠 Interested in problem-solving and new technologies
+- 🚀 Always learning, experimenting and building
+
+**Currently exploring:**
+
+`FastAPI` `RAG` `Semantic Search` `Sentence-BERT`
+
+</td>
+
+<td width="40%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Animated developer coding at a computer"/>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🎯 My Developer Philosophy
+
+**Think. Build. Break. Learn. Repeat.**
+
+</div>
 
 ---
 
